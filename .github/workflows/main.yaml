@@ -134,13 +134,15 @@ jobs:
           tag: ${{ github.event.release.tag_name }}
           body: ${{ github.event.release.body }}
 
-      - name: Deploy Release
-        id: deploy_release
-        uses: fjogeleit/http-request-action@v1
-        with:
-          url: 'https://api.foundryvtt.com/_api/packages/release_version'
-          method: 'POST'
-          contentType: 'application/json'
-          customHeaders: '{"Authorization": "${{ secrets.FVTT_PACKAGE_RELEASE_TOKEN }}"}'
-          preventFailureOnNoResponse: 'true'
-          data: '{"id": "token-action-hud-dangerousgary","dry-run":false,"release":{"version":"${{github.event.release.tag_name}}","manifest":"https://github.com/12-Monkeys-Developers/token-action-hud-dangerousgary/releases/download/${{github.event.release.tag_name}}/module.json","notes":"https://github.com/12-Monkeys-Developers/token-action-hud-dangerousgary/blob/${{github.event.release.tag_name}}/CHANGELOG.md","compatibility":{"minimum":"14","verified":"14","maximum":"14"}}}'
+      # Désactivé tant que le module n'est pas déclaré sur foundryvtt.com (403 « Invalid Release API token »).
+      # À réactiver une fois le paquet créé et le secret FVTT_PACKAGE_RELEASE_TOKEN renseigné.
+      # - name: Deploy Release
+      #   id: deploy_release
+      #   uses: fjogeleit/http-request-action@v1
+      #   with:
+      #     url: 'https://api.foundryvtt.com/_api/packages/release_version'
+      #     method: 'POST'
+      #     contentType: 'application/json'
+      #     customHeaders: '{"Authorization": "${{ secrets.FVTT_PACKAGE_RELEASE_TOKEN }}"}'
+      #     preventFailureOnNoResponse: 'true'
+      #     data: '{"id": "token-action-hud-dangerousgary","dry-run":false,"release":{"version":"${{github.event.release.tag_name}}","manifest":"https://github.com/12-Monkeys-Developers/token-action-hud-dangerousgary/releases/download/${{github.event.release.tag_name}}/module.json","notes":"https://github.com/12-Monkeys-Developers/token-action-hud-dangerousgary/blob/${{github.event.release.tag_name}}/CHANGELOG.md","compatibility":{"minimum":"14","verified":"14","maximum":"14"}}}'
