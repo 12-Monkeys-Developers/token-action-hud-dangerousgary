@@ -1,0 +1,27 @@
+{
+  "tokenActionHud": {
+    "dangerousgary": {
+      "saves": "Sauvegardes",
+      "combat": "Combat",
+      "weapons": "Armes",
+      "artefacts": "Artefacts",
+      "attacks": "Attaques",
+      "classes": "Classes et Talents",
+      "classSaves": "Classes",
+      "talents": "Talents",
+      "inventory": "Inventaire",
+      "armour": "Armures",
+      "equipment": "Objets",
+      "artefactCapacities": "Capacités d'artefact",
+      "rest": "Repos",
+      "effects": "Effets",
+      "statuses": "États",
+      "ongoing": "Effets continus",
+      "criticalDamage": "Dommages critiques (dé explosif)",
+      "notEquipped": "Non équipée",
+      "equipped": "Équipée",
+      "lockedCapacity": "Niveau insuffisant",
+      "endOngoing": "Clic : mettre fin à l'effet"
+    }
+  }
+}

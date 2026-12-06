@@ -1,0 +1,27 @@
+{
+  "tokenActionHud": {
+    "dangerousgary": {
+      "saves": "Saves",
+      "combat": "Combat",
+      "weapons": "Weapons",
+      "artefacts": "Artefacts",
+      "attacks": "Attacks",
+      "classes": "Classes and Talents",
+      "classSaves": "Classes",
+      "talents": "Talents",
+      "inventory": "Inventory",
+      "armour": "Armour",
+      "equipment": "Items",
+      "artefactCapacities": "Artefact capacities",
+      "rest": "Rest",
+      "effects": "Effects",
+      "statuses": "Conditions",
+      "ongoing": "Ongoing effects",
+      "criticalDamage": "Critical damage (exploding die)",
+      "notEquipped": "Not equipped",
+      "equipped": "Equipped",
+      "lockedCapacity": "Level too low",
+      "endOngoing": "Click: end the effect"
+    }
+  }
+}

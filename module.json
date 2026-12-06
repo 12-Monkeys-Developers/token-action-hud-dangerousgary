@@ -1,0 +1,54 @@
+{
+  "id": "token-action-hud-dangerousgary",
+  "title": "Token Action HUD Dangerous Gary",
+  "description": "Token Action HUD is a repositionable HUD of actions for a selected token.",
+  "url": "#{URL}#",
+  "version": "#{VERSION}#",
+  "manifest": "#{MANIFEST}#",
+  "download": "#{DOWNLOAD}#",
+  "authors": [
+    {
+      "name": "Kristov"
+    }
+  ],
+  "esmodules": ["scripts/init.mjs"],
+  "styles": ["styles.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ],
+  "compatibility": {
+    "minimum": 14,
+    "verified": 14,
+    "maximum": 14
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "token-action-hud-core",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.0.0",
+          "verified": "2.1.2"
+        }
+      }
+    ],
+    "systems": [
+      {
+        "id": "dangerousgary",
+        "type": "system",
+        "compatibility": {
+          "verified": "1.4.5"
+        }
+      }
+    ]
+  }
+}
